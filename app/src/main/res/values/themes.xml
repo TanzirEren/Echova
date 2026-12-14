@@ -12,6 +12,10 @@
         <item name="fontFamily">@font/varela_round</item>
     </style>
 
+    <!-- Empty base styles so dotted names like Text.Title and Clay.Card resolve -->
+    <style name="Text" />
+    <style name="Clay" />
+
     <!-- Typography: Poppins for headings/buttons, Varela Round for body -->
     <style name="Text.Title">
         <item name="android:textSize">30sp</item>
