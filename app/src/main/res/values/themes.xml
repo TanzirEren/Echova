@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Echova" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/clay_accent</item>
+        <item name="colorPrimaryDark">@color/clay_bg</item>
+        <item name="colorAccent">@color/clay_accent</item>
+        <item name="android:windowBackground">@color/clay_bg</item>
+        <item name="android:statusBarColor">@color/clay_bg</item>
+        <item name="android:navigationBarColor">@color/clay_bg</item>
+        <item name="android:windowLightStatusBar">@bool/light_status</item>
+        <item name="android:fontFamily">@font/varela_round</item>
+        <item name="fontFamily">@font/varela_round</item>
+    </style>
+
+    <!-- Typography: Poppins for headings/buttons, Varela Round for body -->
+    <style name="Text.Title">
+        <item name="android:textSize">30sp</item>
+        <item name="android:textColor">@color/clay_text</item>
+        <item name="android:fontFamily">@font/poppins_bold</item>
+        <item name="fontFamily">@font/poppins_bold</item>
+    </style>
+    <style name="Text.H2">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/clay_text</item>
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="fontFamily">@font/poppins_semibold</item>
+    </style>
+    <style name="Text.Body">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/clay_text</item>
+        <item name="android:fontFamily">@font/varela_round</item>
+        <item name="fontFamily">@font/varela_round</item>
+    </style>
+    <style name="Text.Soft">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/clay_text_soft</item>
+        <item name="android:fontFamily">@font/varela_round</item>
+        <item name="fontFamily">@font/varela_round</item>
+    </style>
+    <style name="Text.Caption">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/clay_text_soft</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="fontFamily">@font/poppins_medium</item>
+    </style>
+
+    <style name="Clay.Card">
+        <item name="android:background">@drawable/bg_clay_card</item>
+        <item name="android:paddingLeft">20dp</item>
+        <item name="android:paddingTop">18dp</item>
+        <item name="android:paddingRight">25dp</item>
+        <item name="android:paddingBottom">25dp</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+
+    <style name="Btn">
+        <item name="android:layout_height">52dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:paddingLeft">18dp</item>
+        <item name="android:paddingRight">22dp</item>
+        <item name="android:paddingBottom">6dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="fontFamily">@font/poppins_medium</item>
+    </style>
+    <style name="Btn.Primary">
+        <item name="android:background">@drawable/bg_btn_primary</item>
+        <item name="android:textColor">@color/clay_on_accent</item>
+    </style>
+    <style name="Btn.Soft">
+        <item name="android:background">@drawable/bg_btn_soft</item>
+        <item name="android:textColor">@color/clay_text</item>
+        <item name="android:layout_height">46dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:paddingBottom">4dp</item>
+    </style>
+    <style name="Btn.Peach">
+        <item name="android:background">@drawable/bg_btn_peach</item>
+        <item name="android:textColor">#FFFFFFFF</item>
+        <item name="android:layout_height">46dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:paddingBottom">4dp</item>
+    </style>
+    <style name="Chip">
+        <item name="android:background">@drawable/bg_chip</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="android:layout_height">42dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:paddingLeft">14dp</item>
+        <item name="android:paddingRight">17dp</item>
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="fontFamily">@font/poppins_medium</item>
+    </style>
+    <style name="IconBtn">
+        <item name="android:layout_width">46dp</item>
+        <item name="android:layout_height">46dp</item>
+        <item name="android:background">@drawable/bg_circle</item>
+        <item name="android:padding">11dp</item>
+        <item name="android:tint">@color/clay_accent</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+    <style name="Input">
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:textColor">@color/clay_text</item>
+        <item name="android:textColorHint">@color/clay_text_soft</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:padding">14dp</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:fontFamily">@font/varela_round</item>
+        <item name="fontFamily">@font/varela_round</item>
+    </style>
+</resources>

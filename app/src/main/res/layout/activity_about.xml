@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingTop="12dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="4dp">
+        <ImageView
+            android:id="@+id/btn_back"
+            style="@style/IconBtn"
+            android:src="@drawable/ic_back" />
+        <TextView
+            style="@style/Text.H2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:text="About Echova"
+            android:textSize="20sp" />
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                style="@style/Clay.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+        style="@style/Text.Title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Echova"
+        android:textSize="28sp" />
+                <TextView
+        style="@style/Text.Soft"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Version 1.0.0  •  com.echova.trim" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Echova helps you hear audio, trim the exact sound you want and keep it as a named clip."
+        android:layout_marginTop="10dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/Clay.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+        style="@style/Text.H2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Features" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•  Import any audio or video file"
+        android:layout_marginTop="6dp" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•  Paste a Pinterest or direct video link"
+        android:layout_marginTop="6dp" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•  Share a Pinterest video straight into Echova"
+        android:layout_marginTop="6dp" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•  Audio is extracted from video automatically"
+        android:layout_marginTop="6dp" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•  Enhance: Clean and SFX focus modes with adjustable strength"
+        android:layout_marginTop="6dp" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•  Original vs enhanced A/B preview"
+        android:layout_marginTop="6dp" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•  Zoomable waveform with drag-to-trim handles"
+        android:layout_marginTop="6dp" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•  Play selection, play all and loop preview"
+        android:layout_marginTop="6dp" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•  Set start / set end while the audio plays"
+        android:layout_marginTop="6dp" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•  Fade in, fade out and loudness normalize"
+        android:layout_marginTop="6dp" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•  Save many named clips from one source"
+        android:layout_marginTop="6dp" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•  Tags for every clip"
+        android:layout_marginTop="6dp" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•  Choose your own save folder"
+        android:layout_marginTop="6dp" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•  Library with search, favorites and sorting"
+        android:layout_marginTop="6dp" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•  Rename, share and delete clips"
+        android:layout_marginTop="6dp" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•  Mono export option and custom file name prefix"
+        android:layout_marginTop="6dp" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•  Light, dark or system theme"
+        android:layout_marginTop="6dp" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="•  Haptic feedback and keep-screen-on options"
+        android:layout_marginTop="6dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/Clay.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+        style="@style/Text.H2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="About enhancement" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enhancement runs fully on your phone. Clean removes low rumble and quiet noise. SFX focus lowers centre-panned voice in stereo files so effects stand out. It is not an AI separator, so results depend on the source."
+        android:layout_marginTop="6dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/Clay.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp">
+
+                <TextView
+        style="@style/Text.H2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Please note" />
+                <TextView
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Only use audio you have the right to use. Link downloads depend on the website and may stop working if it changes."
+        android:layout_marginTop="6dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

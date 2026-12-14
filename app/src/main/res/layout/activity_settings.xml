@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/nav_bar"
+        android:scrollbars="none">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+            <TextView style="@style/Text.Title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16dp" android:text="Settings" />
+
+            <LinearLayout
+                style="@style/Clay.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+        style="@style/Text.Caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="STORAGE"
+        android:layout_marginBottom="4dp" />
+                <LinearLayout android:id="@+id/row_folder" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true" android:gravity="center_vertical" android:minHeight="58dp" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Save folder" />
+                        <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Where your clips are saved" android:textSize="12sp" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/tv_folder_val" style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:maxWidth="130dp" android:ellipsize="end" android:gravity="end" android:singleLine="true" android:text="" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+                <LinearLayout android:id="@+id/row_folder_reset" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true" android:gravity="center_vertical" android:minHeight="58dp" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Use default folder" />
+                        <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Go back to the app folder" android:textSize="12sp" />
+                    </LinearLayout>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+                <LinearLayout android:id="@+id/row_maxlen" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true" android:gravity="center_vertical" android:minHeight="58dp" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Maximum import length" />
+                        <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Longer files are cut to this length" android:textSize="12sp" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/tv_maxlen_val" style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:maxWidth="130dp" android:ellipsize="end" android:gravity="end" android:singleLine="true" android:text="" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+                <LinearLayout android:id="@+id/row_prefix" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true" android:gravity="center_vertical" android:minHeight="58dp" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="File name prefix" />
+                        <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Used when you leave the name empty" android:textSize="12sp" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/tv_prefix_val" style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:maxWidth="130dp" android:ellipsize="end" android:gravity="end" android:singleLine="true" android:text="" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:minHeight="58dp" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Export as mono" />
+                        <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Smaller files, centre-mixed sound" android:textSize="12sp" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.SwitchCompat android:id="@+id/sw_mono" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+            </LinearLayout>
+            <LinearLayout
+                style="@style/Clay.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+        style="@style/Text.Caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AUDIO"
+        android:layout_marginBottom="4dp" />
+                <LinearLayout android:id="@+id/row_enh_mode" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true" android:gravity="center_vertical" android:minHeight="58dp" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Default enhance mode" />
+                        <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mode used when a file opens" android:textSize="12sp" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/tv_enh_mode_val" style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:maxWidth="130dp" android:ellipsize="end" android:gravity="end" android:singleLine="true" android:text="" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="8dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <TextView style="@style/Text.Body" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Default enhance strength" />
+                        <TextView android:id="@+id/tv_strength_val" style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                    </LinearLayout>
+                    <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="How strong the enhancement is" android:textSize="12sp" />
+                    <SeekBar android:id="@+id/seek_strength" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:max="100" android:progressTint="@color/clay_accent" android:thumbTint="@color/clay_accent" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:minHeight="58dp" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Normalize on save" />
+                        <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Make every clip equally loud" android:textSize="12sp" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.SwitchCompat android:id="@+id/sw_normalize" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="8dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <TextView style="@style/Text.Body" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Default fade in" />
+                        <TextView android:id="@+id/tv_fin_val" style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                    </LinearLayout>
+                    <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Avoids clicks at the start" android:textSize="12sp" />
+                    <SeekBar android:id="@+id/seek_fin" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:max="500" android:progressTint="@color/clay_accent" android:thumbTint="@color/clay_accent" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="8dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <TextView style="@style/Text.Body" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Default fade out" />
+                        <TextView android:id="@+id/tv_fout_val" style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                    </LinearLayout>
+                    <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Avoids clicks at the end" android:textSize="12sp" />
+                    <SeekBar android:id="@+id/seek_fout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:max="500" android:progressTint="@color/clay_accent" android:thumbTint="@color/clay_accent" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:minHeight="58dp" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Loop preview by default" />
+                        <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Repeat the selected part" android:textSize="12sp" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.SwitchCompat android:id="@+id/sw_loop" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:minHeight="58dp" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Auto-play after loading" />
+                        <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Start listening right away" android:textSize="12sp" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.SwitchCompat android:id="@+id/sw_autoplay" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+            </LinearLayout>
+            <LinearLayout
+                style="@style/Clay.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+        style="@style/Text.Caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="APPEARANCE &amp; FEEL"
+        android:layout_marginBottom="4dp" />
+                <LinearLayout android:id="@+id/row_theme" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true" android:gravity="center_vertical" android:minHeight="58dp" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Theme" />
+                        <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Light, dark or follow system" android:textSize="12sp" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/tv_theme_val" style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:maxWidth="130dp" android:ellipsize="end" android:gravity="end" android:singleLine="true" android:text="" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:minHeight="58dp" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Haptic feedback" />
+                        <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Small vibration on taps" android:textSize="12sp" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.SwitchCompat android:id="@+id/sw_haptic" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:minHeight="58dp" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Keep screen on in editor" />
+                        <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Screen stays awake while editing" android:textSize="12sp" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.SwitchCompat android:id="@+id/sw_keepon" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+            </LinearLayout>
+            <LinearLayout
+                style="@style/Clay.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+        style="@style/Text.Caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="LIBRARY"
+        android:layout_marginBottom="4dp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:minHeight="58dp" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Confirm before delete" />
+                        <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ask before deleting a clip" android:textSize="12sp" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.SwitchCompat android:id="@+id/sw_confirm" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+            </LinearLayout>
+            <LinearLayout
+                style="@style/Clay.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+        style="@style/Text.Caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DATA"
+        android:layout_marginBottom="4dp" />
+                <LinearLayout android:id="@+id/row_clear_cache" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true" android:gravity="center_vertical" android:minHeight="58dp" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Clear import cache" />
+                        <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Temporary copies of imported files" android:textSize="12sp" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/tv_cache_val" style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:maxWidth="130dp" android:ellipsize="end" android:gravity="end" android:singleLine="true" android:text="" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+                <LinearLayout android:id="@+id/row_clear_lib" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true" android:gravity="center_vertical" android:minHeight="58dp" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Clear library list" />
+                        <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Keeps the audio files in your folder" android:textSize="12sp" />
+                    </LinearLayout>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+                <LinearLayout android:id="@+id/row_reset" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true" android:gravity="center_vertical" android:minHeight="58dp" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Reset all settings" />
+                        <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Your saved clips stay safe" android:textSize="12sp" />
+                    </LinearLayout>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+            </LinearLayout>
+            <LinearLayout
+                style="@style/Clay.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+        style="@style/Text.Caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ABOUT"
+        android:layout_marginBottom="4dp" />
+                <LinearLayout android:id="@+id/row_about" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true" android:gravity="center_vertical" android:minHeight="58dp" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="About Echova" />
+                        <TextView style="@style/Text.Soft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Version, features and notes" android:textSize="12sp" />
+                    </LinearLayout>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="2dp" android:layout_marginBottom="2dp" android:alpha="0.35" android:background="@drawable/bg_divider" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <include
+        layout="@layout/view_bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="76dp"
+        android:layout_alignParentBottom="true" />
+</RelativeLayout>

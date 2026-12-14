@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="clay_bg">#E9E5F6</color>
+    <color name="clay_surface">#F4F1FC</color>
+    <color name="clay_surface_dark">#E0DAF1</color>
+    <color name="clay_shadow">#C3BBDD</color>
+    <color name="clay_highlight">#FFFFFF</color>
+    <color name="clay_accent">#7B6CF6</color>
+    <color name="clay_accent_dark">#5A4BD6</color>
+    <color name="clay_accent_light">#9C8FFF</color>
+    <color name="clay_peach">#FFB38E</color>
+    <color name="clay_peach_dark">#E58C62</color>
+    <color name="clay_mint">#7FE0C8</color>
+    <color name="clay_text">#2B2750</color>
+    <color name="clay_text_soft">#6F6B93</color>
+    <color name="clay_on_accent">#FFFFFF</color>
+    <color name="clay_overlay">#B3201D38</color>
+    <color name="clay_wave_dim">#B9B2DA</color>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/loading"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_overlay"
+    android:clickable="true"
+    android:focusable="true"
+    android:visibility="gone">
+
+    <LinearLayout
+        style="@style/Clay.Card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="36dp"
+        android:gravity="center_horizontal"
+        android:paddingTop="26dp"
+        android:paddingBottom="32dp">
+
+        <ProgressBar
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:indeterminate="true"
+            android:indeterminateTint="@color/clay_accent" />
+
+        <TextView
+            android:id="@+id/loading_text"
+            style="@style/Text.Body"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="Loading…" />
+
+        <TextView
+            android:id="@+id/btn_cancel"
+            style="@style/Btn.Soft"
+            android:layout_width="wrap_content"
+            android:layout_marginTop="16dp"
+            android:minWidth="120dp"
+            android:text="Cancel"
+            android:visibility="gone" />
+    </LinearLayout>
+</FrameLayout>
